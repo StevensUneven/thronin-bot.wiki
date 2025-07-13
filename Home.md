@@ -12,8 +12,8 @@ Thronin is an **advanced bot designed to enhance gameplay** in *Throne and Liber
 
 Thronin offers a wide range of features to automate and optimize your *Throne and Liberty* experience:
 
-- **Automated Fishing**: Effortlessly equips your fishing pole, casts the line, and reels in fish when the bobber indicates a bite. Thronin determines the optimal reel-in time and direction to maximize success. Note that fishing does not currently work with "Famous Fishing Spots" due to color interference with the bobber detection.
-- **Classless System**: Thronin works seamlessly with **any class or build** in *Throne and Liberty*, offering **full customization of your skillbar** to tailor combat strategies to your unique playstyle. You can define skill usage, casting, recovery skills, and set repetitions per use.
+- **Automated Fishing**: Effortlessly equips your fishing pole, casts the line, and reels in fish when the bobber indicates a bite. Thronin determines the optimal reel-in time and direction to maximize success.
+- **Classless System**: Thronin works seamlessly with **any class or build**, offering **full customization of your skillbar** to tailor combat strategies to your unique playstyle. You can define skill usage, casting, recovery skills, and set repetitions per use.
 - **Customizable Farming Locations**: Select and automate farming routines for different in-game locations, enhancing resource collection and maximizing efficiency. Currently, the system **fully supports contracts in Canina Village**.
 - **Resource Gathering**: Automates essential tasks like **mining resources**, purchasing daily items from vendors (e.g., Contract Coin Merchant, Sundries Merchant, Guild Merchant), and collecting various in-game rewards from Amitoi, Battle Pass, and Guild collections.
 - **Advanced Trackers**: Thronin incorporates sophisticated tracking mechanisms to ensure precise automation:
@@ -27,7 +27,7 @@ Thronin offers a wide range of features to automate and optimize your *Throne an
 - **Item Storage**: Automatically deposits collected items into storage, preventing inventory overflow during farming routines.
 - **Contract Completion**: Automates the completion of in-game contracts for rewards and progression, significantly saving manual effort.
 - **Crash Detection**: Thronin is designed to **detect when you are kicked or if the game crashes**, attempting to close and restart the game to ensure minimal disruption and uninterrupted gameplay.
-- **Advanced Gameplay Modes**:
+- **Advanced Gameplay Modes (aka Routines)**:
     - **Assist Mode**: Automates the skills you configure in the Skillbars tab, allowing you to focus on character positioning and strategic movement during combat. It handles health and mana management and skill rotation.
     - **Fishing Mode**: Provides **full automation of the fishing process**, from equipping the pole to reeling in fish.
     - **Party Mode**: Enables your character to follow a party leader in dungeons, daily contracts, or farming activities. It automatically accepts party invites and shared contracts, and engages selected enemies.

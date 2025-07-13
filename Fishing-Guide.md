@@ -1,7 +1,5 @@
 ***Fishing does not currently work with the Famous Fishing Spots as the surrounding fish put off the same color as the bobber causing it to get inaccurate readings.***
 
-Fishing in **Throne and Liberty** can be time-consuming, but with Thronin’s **Fishing Mode**, you can automate the entire process—from equipping your fishing pole to perfectly reeling in fish. Let Thronin handle the grind so you can focus on enjoying the game!
-
 ### **Getting Started**
 
 - Open the **General** tab in Thronin.

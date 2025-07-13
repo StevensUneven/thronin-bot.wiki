@@ -1,8 +1,4 @@
-***Currently only Canina Village is supported. There are no plans to add Talendre contracts as getting to the contract managers is feasible.***
-
-***This video is outdated however still mostly accurate. See below for new UI with guides.***
-
-Ready to take the grind out of your daily contracts in Throne and Liberty? This post is all about how Thronin can make your gameplay faster, easier, and way more efficient. Whether you're looking to level up quickly or just free up some time, Thronin is here to help!
+***Currently only Canina Village is supported. There are no plans to add Talendre contracts as getting to the contract managers is not feasible.***
 
 ### **Getting Started**
 
@@ -11,11 +7,12 @@ Ready to take the grind out of your daily contracts in Throne and Liberty? This 
 - Configure how often the bot should return for new contracts with the **Return to Safe Zone Every** option. I recommend 900 seconds (15 minutes).
 - **(Optional) Drop Contract When None Available:** This option will attempt accept the first available contract and then abandon it. This allows the bot to refresh the available contracts and continue searching.
 
-![](https://c10.patreonusercontent.com/4/patreon-media/p/post/119677060/30fa54550e7f47fe8281ec72869a70ad/e30%3D/1.png?token-hash=IqA-l3roHfwasQfYDHU5-_NvdsTIyolYElieMYonbVA%3D&token-time=1753660800)
+    ![](https://raw.githubusercontent.com/wiki/StevensUneven/thronin-bot/.assets/thronin-ui-4-farming-tab.png)
 
 ### **What Thronin Will Do for You:**
 
 - Teleports to Canina Village to collect contracts.
+the contracts.
 - Heads out to Grayclaw Forest to complete tasks.
 - Repeats the entire cycle seamlessly!
 
