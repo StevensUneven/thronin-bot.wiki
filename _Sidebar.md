@@ -1,0 +1,1 @@
+[![Support the developer on Patreon](https://raw.githubusercontent.com/wiki/StevensUneven/thronin-bot/.assets/patreon-support-link.png)](https://www.patreon.com/c/throninbot/membership "Thronin Patreon")
