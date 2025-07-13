@@ -9,6 +9,9 @@ Before you begin, ensure you have the following installed:
     - Run the installer and follow the prompts.
     - **Important:** You must add the Tesseract installation path to your system's `PATH` environment variables. For easy instructions, refer to [this video tutorial](https://www.youtube.com/watch?v=2kWvk4C1pMo).
 
+        > ⚠️ Restart your PC after adjusting your system's `PATH` environment variables.
+
+
 ## Step 1: Clone the Repository
 
 Open your command prompt (CMD) or PowerShell and navigate to the directory where you want to install Thronin. Then, clone the repository:
@@ -17,6 +20,8 @@ Open your command prompt (CMD) or PowerShell and navigate to the directory where
 git clone https://github.com/StevensUneven/thronin-bot.git
 cd thronin-bot
 ```
+
+![](https://raw.githubusercontent.com/wiki/StevensUneven/thronin-bot/.assets/thronin-install-guide-clone-the-repository.png)
 
 ## Step 2: Set Up the Environment
 
@@ -27,6 +32,8 @@ Run the setup batch script:
 ```
 .\1_Create_Environment.bat
 ```
+
+![](https://raw.githubusercontent.com/wiki/StevensUneven/thronin-bot/.assets/thronin-install-guide-setup-the-environment.png)
 
 This script will:
 
@@ -41,5 +48,7 @@ Once the environment setup is complete, you can run Thronin using the dedicated 
 ```
 .\2_Run_Thronin.bat
 ```
+
+![](https://raw.githubusercontent.com/wiki/StevensUneven/thronin-bot/.assets/thronin-install-guide-run-thronin.png)
 
 This script will activate the virtual environment, check for updates, and then launch the Thronin application.
