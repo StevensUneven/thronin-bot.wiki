@@ -6,9 +6,10 @@ Fishing in **Throne and Liberty** can be time-consuming, but with Thronin’s *
 
 - Open the **General** tab in Thronin.
 - Set **Force Routine** to **Fishing.**
+- Select **Save**
 - Press **HOME** to start Fishing Mode. **(See below: Tips for Optimal Performance)**
 
-    ![](https://c10.patreonusercontent.com/4/patreon-media/p/post/119865924/d2ef1925d21341aa8741109f10a0d8f5/e30%3D/1.png?token-hash=9bHHNdEM5emUWVdM3CgmeZdAqK0MxgZBXAE1dBES6ao%3D&token-time=1753660800)
+    ![](https://raw.githubusercontent.com/wiki/StevensUneven/thronin-bot/.assets/thronin-ui-1-general-tab.png)
 
 
 ### **What Thronin Will Do for You:**
@@ -22,7 +23,7 @@ Fishing in **Throne and Liberty** can be time-consuming, but with Thronin’s *
 - **Repeat Until Stopped**
     - Thronin will repeat the fishing process after each successful catch. To stop Fishing Mode, press **HOME** again.
 
-### **Tips for Optimal Performance**
+### **Tips for Optimal Fishing Performance**
 
 - **Ensure You Have Enough Bait**
 
@@ -35,15 +36,15 @@ Fishing in **Throne and Liberty** can be time-consuming, but with Thronin’s *
     - Zoom in until the edges of the on-screen box align with where the fish usually escapes.
     - Ensure the view is clear and focused.
 
-    ![](https://c10.patreonusercontent.com/4/patreon-media/p/post/119865924/0216bf36ce914c8a9e2f68fabc5c65dd/e30%3D/1.png?token-hash=ffPOn-Ax-yRL6u2IIw-zJ88C2JEx35fV8wsyefxDFMw%3D&token-time=1753660800)
+        ![](https://raw.githubusercontent.com/wiki/StevensUneven/thronin-bot/.assets/tnl-fishing-bobber-good.png)
 
 - **Use the Bobber Tracker Before Starting**
 
-    Before activating Fishing Mode, run the **bobber tracker** to ensure proper detection:
+    Before activating Fishing Mode, use the **bobber tracker** to ensure proper detection:
 
-    - If there are any **blue circles** on the screen before casting, it may interfere with Thronin’s accuracy.
+    - If there are any **blue circles** on the screen before casting, it indicates the tracker is seeing something it thinks is the bobber. This will interfere with Thronin’s accuracy. Move the camera until there are no **blue circles**.
 
-    ![](https://c10.patreonusercontent.com/4/patreon-media/p/post/119865924/cfb5d06e41e04184a35a9e16b6b73c9d/e30%3D/1.png?token-hash=bojAxvV3TCxEk5tS8UnHvgWnGfogG9zXjscm3YhiObo%3D&token-time=1753660800)
+        ![](https://raw.githubusercontent.com/wiki/StevensUneven/thronin-bot/.assets/tnl-fishing-bobber-bad.png)
 
 
 By following these steps and tips, you can make the most of Thronin’s **Fishing Mode**, saving time while maximizing your in-game rewards. Whether you're fishing for resources or completing quests, Thronin is your ultimate fishing assistant! 🎮
