@@ -1,6 +1,6 @@
 ***Fishing does not currently work with the Famous Fishing Spots as the surrounding fish put off the same color as the bobber causing it to get inaccurate readings.***
 
-### **Getting Started**
+## **Getting Started**
 
 - Open the **General** tab in Thronin.
 - Set **Force Routine** to **Fishing.**
@@ -10,7 +10,7 @@
     ![](https://raw.githubusercontent.com/wiki/StevensUneven/thronin-bot/.assets/thronin-ui-1-general-tab.png)
 
 
-### **What Thronin Will Do for You:**
+## **What Thronin Will Do for You:**
 
 - **Equipping the Pole**
     - If your fishing pole isn’t equipped, Thronin will automatically detect and equip it.
@@ -21,7 +21,7 @@
 - **Repeat Until Stopped**
     - Thronin will repeat the fishing process after each successful catch. To stop Fishing Mode, press **HOME** again.
 
-### **Tips for Optimal Fishing Performance**
+## **Tips for Optimal Fishing Performance**
 
 - **Ensure You Have Enough Bait**
 

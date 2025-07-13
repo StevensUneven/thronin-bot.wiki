@@ -1,6 +1,6 @@
 ***Currently only Canina Village is supported. There are no plans to add Talendre contracts as getting to the contract managers is not feasible.***
 
-### **Getting Started**
+## **Getting Started**
 
 - Open the **Farming** Tab in Thronin.
 - Select **Canina Village** only.
@@ -9,7 +9,7 @@
 
     ![](https://raw.githubusercontent.com/wiki/StevensUneven/thronin-bot/.assets/thronin-ui-4-farming-tab.png)
 
-### **What Thronin Will Do for You:**
+## **What Thronin Will Do for You:**
 
 - Teleports to Canina Village to collect contracts.
 the contracts.
@@ -18,7 +18,7 @@ the contracts.
 
 By automating this process, Thronin helps you stay ahead without the hassle of constant manual effort.
 
-### **Currently Supported Contracts in Canina Village**
+## **Currently Supported Contracts in Canina Village**
 
 - A Deadly Dance
 - A Dwarf's Sad Story
