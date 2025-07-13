@@ -1,6 +1,6 @@
-![](https://c10.patreonusercontent.com/4/patreon-media/p/post/126957948/1b29808066974e51afe742c122f45008/e30%3D/1.png?token-hash=wBqniWF6sLYIt6LwGK8K4iyF6BeyqaJyFgMU7NLfpRE%3D&token-time=1753660800)
+![](https://raw.githubusercontent.com/wiki/StevensUneven/thronin-bot/.assets/thronin-ui-1-general-tab.png)
 
-### **None (Standard AFK Farming Routine)**
+## **None (Standard AFK Farming Routine)**
 
 This is the default routine, ideal for AFK farming. Before starting, make sure your character is in the **Safe Zone**.
 
@@ -48,7 +48,7 @@ This is the default routine, ideal for AFK farming. Before starting, make sure y
     Once back in the Safe Zone, it performs the Safe Zone routine again and moves to the next farming location.
 
 
-### **Safe Zone Routine**
+## **Safe Zone Routine**
 
 Performed at the start of the **None** routine or when returning from farming.
 
@@ -63,7 +63,6 @@ Performed at the start of the **None** routine or when returning from farming.
 - Exits Amitoi House.
 
 > ⚠️ You must pre-select your Amitoi and destination—Thronin will repeat those settings.
->
 
 **Battle Pass Collection**
 
@@ -101,24 +100,19 @@ Performed at the start of the **None** routine or when returning from farming.
 - Visits the **Guild Merchant** and buys selected items.
 - Deposits items in the **Storage Chest**.
 
-![](https://c10.patreonusercontent.com/4/patreon-media/p/post/126957948/501b54c4f8fc47f3bd76fd81aeea0086/e30%3D/1.png?token-hash=PyNa5ll0sKLLKod70Ob9BLa9Hmy7U7nra8DGAxUlP3o%3D&token-time=1753660800)
+    ![](https://raw.githubusercontent.com/wiki/StevensUneven/thronin-bot/.assets/thronin-ui-3-safe-zone-tab.png)
 
-### **Fishing**
+## **Fishing**
 
 Automatically equips the **Fishing Pole**, casts the line, and reels in fish when a bite is detected.
 
-> 👉 For tips and a full guide, see:
->
->
-> https://www.patreon.com/posts/fishing-guide-119865924
->
+> 👉 For tips and a full guide, see: https://github.com/StevensUneven/thronin-bot/wiki/Fishing-Guide
 
-### **Battle No Exit**
+## **Battle No Exit**
 
 Similar to the **None** routine but without returning to the Safe Zone.
 
 > ⚠️ You must manually place your character in the farming spot.
->
 
 Performs the same **Battle Cycle** as the None routine:
 
@@ -132,7 +126,7 @@ Performs the same **Battle Cycle** as the None routine:
 
 The bot will **not** teleport back to Safe Zone after combat.
 
-### **Battle Assist**
+## **Battle Assist**
 
 This routine is for users who want to control movement and only automate skills.
 
@@ -146,7 +140,7 @@ This routine is for users who want to control movement and only automate skills.
 > ❌ Does not block, respawn, use quick slots, gather resources, or activate Astral Vision.
 >
 
-### **Battle Party**
+## **Battle Party**
 
 For users who want this character to follow a party leader in dungeons, daily contracts, or farming.
 
